@@ -1,1 +1,2 @@
-Welcome to the druBot wiki.
+Welcome to the druBot wiki!
+It's all about druBot.
