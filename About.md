@@ -1,1 +1,1 @@
-Welcome to druBot wiki.
+Welcome to the druBot wiki.
