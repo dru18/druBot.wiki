@@ -1,2 +1,1 @@
-Welcome to the druBot wiki!
-It's all about druBot.
+There are two main files for edit. **app.js** and **index.md**. **app.js** is for mastodon [bot](https://botsin.space/@dru) and index.md is for the [website](https://dru18.github.io/druBot).
